@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cristian Rodriguez | Portafolio Analista de Sistemas</title>
+    <meta name="description" content="Portafolio de Cristian Rodriguez, Analista de Sistemas con experiencia en Auditoría TI, soporte técnico y desarrollo de software.">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">CR.</div>
+        <ul class="nav-links">
+            <li><a href="#home" class="nav-link active" data-i18n="nav_home">Inicio</a></li>
+            <li><a href="#about" class="nav-link" data-i18n="nav_about">Sobre Mí</a></li>
+            <li><a href="#experience" class="nav-link" data-i18n="nav_experience">Experiencia</a></li>
+            <li><a href="#skills" class="nav-link" data-i18n="nav_skills">Habilidades</a></li>
+            <li><a href="#projects" class="nav-link" data-i18n="nav_projects">Proyectos</a></li>
+            <li><a href="#contact" class="nav-link" data-i18n="nav_contact">Contacto</a></li>
+        </ul>
+        <div class="nav-controls">
+            <button id="theme-toggle" class="theme-btn" title="Cambiar tema">
+                <i class="fas fa-sun"></i>
+            </button>
+            <button id="lang-toggle" class="lang-btn">
+                <span class="lang-es active">ES</span> | <span class="lang-en">EN</span>
+            </button>
+            <div class="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container">
+        <!-- Hero Section -->
+        <section id="home" class="section">
+            <div class="hero-content">
+                <div class="profile-img-container">
+                    <img src="profile.jpg" alt="Cristian Rodriguez" class="profile-img">
+                </div>
+                <div class="hero-text">
+                    <h1>CRISTIAN<br><span class="highlight">RODRIGUEZ</span></h1>
+                    <h2 data-i18n="hero_title">ANALISTA DE SISTEMAS</h2>
+                    <p data-i18n="hero_desc">Me caracterizo por mi responsabilidad, atención al detalle y trabajo en equipo. Me encuentro en constante aprendizaje y busco desarrollarme en el área de sistemas, aportando compromiso y dedicación.</p>
+                    <div class="hero-buttons">
+                        <a href="#contact" class="btn primary-btn" data-i18n="hero_btn_contact">Contáctame</a>
+                        <a href="#experience" class="btn secondary-btn" data-i18n="hero_btn_exp">Ver Experiencia</a>
+                    </div>
+                </div>
+            </div>
+            <a href="#about" class="scroll-down">
+                <i class="fas fa-chevron-down"></i>
+            </a>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section">
+            <div class="section-content">
+                <h2 class="section-title"><span data-i18n="about_title_1">Sobre</span> <span class="highlight" data-i18n="about_title_2">Mí</span></h2>
+                <div class="about-grid">
+                    <div class="about-card">
+                        <i class="fas fa-graduation-cap card-icon"></i>
+                        <h3 data-i18n="about_edu">Educación</h3>
+                        <div class="education-item">
+                            <h4 data-i18n="about_edu_1_title">Universidad Tecnológica Nacional</h4>
+                            <p data-i18n="about_edu_1_desc">Técnico Universitario en Sistemas Informáticos</p>
+                            <span class="date" data-i18n="about_edu_1_date">2022 - Actualidad</span>
+                        </div>
+                        <div class="education-item">
+                            <h4 data-i18n="about_edu_2_title">Escuela Técnica Raggio</h4>
+                            <p data-i18n="about_edu_2_desc">Maestro Mayor de Obras</p>
+                        </div>
+                    </div>
+                    <div class="about-card">
+                        <i class="fas fa-globe card-icon"></i>
+                        <h3 data-i18n="about_lang">Idiomas</h3>
+                        <div class="language-item">
+                            <h4 data-i18n="about_lang_1">Inglés</h4>
+                            <div class="progress-bar">
+                                <div class="progress" style="width: 40%;"></div>
+                            </div>
+                            <span class="level" data-i18n="about_lang_1_lvl">Básico</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience" class="section">
+            <div class="section-content">
+                <h2 class="section-title"><span data-i18n="exp_title_1">Experiencia</span> <span class="highlight" data-i18n="exp_title_2">Laboral</span></h2>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <h3 data-i18n="exp_1_role">Auditor TI</h3>
+                            <h4>EY</h4>
+                            <span class="date" data-i18n="exp_1_date">Diciembre 2024 - Actualidad</span>
+                            <ul>
+                                <li data-i18n="exp_1_li_1">Análisis de procesos de negocio y TI, orientado a optimización y automatización.</li>
+                                <li data-i18n="exp_1_li_2">Testing de controles de TI e ITGC sobre sistemas y aplicaciones empresariales.</li>
+                                <li data-i18n="exp_1_li_3">Evaluación de riesgos tecnológicos y controles de seguridad.</li>
+                                <li data-i18n="exp_1_li_4">Gestión, revisión y seguimiento de tickets ITSM en SAP, Ariba y Zafiro (InvGate, ServiceNow, Jira).</li>
+                                <li data-i18n="exp_1_li_5">Extracción y análisis de datos mediante herramientas de consulta.</li>
+                                <li data-i18n="exp_1_li_6">Elaboración de informes técnicos y documentación de auditoría.</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <h3 data-i18n="exp_2_role">Técnico de Ascensores</h3>
+                            <h4>Ascensores SI</h4>
+                            <span class="date" data-i18n="exp_2_date">2017 - Noviembre 2024</span>
+                            <ul>
+                                <li data-i18n="exp_2_li_1">Mantenimiento e instalación de ascensores, organizando tareas y plazos.</li>
+                                <li data-i18n="exp_2_li_2">Coordinación de soporte técnico 24 hs, gestionando recursos e incidencias.</li>
+                                <li data-i18n="exp_2_li_3">Gestión de inventarios y documentación técnica.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="section">
+            <div class="section-content">
+                <h2 class="section-title"><span data-i18n="skills_title_1">Habilidades y</span> <span class="highlight" data-i18n="skills_title_2">Conocimientos</span></h2>
+                <div class="skills-grid">
+                    <div class="skill-card">
+                        <i class="fas fa-ticket-alt skill-icon"></i>
+                        <h3>ITSM & Ticketing</h3>
+                        <p>InvGate, ServiceNow, Jira Service Management, Central de Atención</p>
+                    </div>
+                    <div class="skill-card">
+                        <i class="fas fa-code skill-icon"></i>
+                        <h3 data-i18n="skills_lang">Lenguajes</h3>
+                        <p>C++, C#, Python</p>
+                    </div>
+                    <div class="skill-card">
+                        <i class="fas fa-database skill-icon"></i>
+                        <h3 data-i18n="skills_db">Bases de Datos</h3>
+                        <p>SQL, MongoDB</p>
+                    </div>
+                    <div class="skill-card">
+                        <i class="fas fa-server skill-icon"></i>
+                        <h3 data-i18n="skills_infra">Infraestructura</h3>
+                        <p data-i18n="skills_infra_desc">Instalación y configuración de Software y Hardware</p>
+                    </div>
+                    <div class="skill-card">
+                        <i class="fas fa-file-code skill-icon"></i>
+                        <h3 data-i18n="skills_api">Formato & APIs</h3>
+                        <p>JSON, Postman</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section">
+            <div class="section-content">
+                <h2 class="section-title"><span data-i18n="proj_title_1">Mis</span> <span class="highlight" data-i18n="proj_title_2">Proyectos</span></h2>
+                <p class="projects-subtitle" data-i18n="proj_subtitle">Una selección de proyectos recientes en los que he trabajado.</p>
+                <div class="projects-grid">
+                    <!-- Placeholder projects -->
+                    <div class="project-card">
+                        <div class="project-img" style="background-image: url('itsm_project.png');">
+                        </div>
+                        <div class="project-info">
+                            <h3 data-i18n="proj_1_title">Sistema de Gestión ITSM</h3>
+                            <p data-i18n="proj_1_desc">Automatización de procesos de ticketing y seguimiento de incidentes integrando APIs.</p>
+                            <div class="project-tags">
+                                <span>C#</span>
+                                <span>SQL</span>
+                                <span>JSON</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <div class="project-img" style="background-image: url('audit_dashboard.png');">
+                        </div>
+                        <div class="project-info">
+                            <h3 data-i18n="proj_2_title">Dashboard de Auditoría TI</h3>
+                            <p data-i18n="proj_2_desc">Plataforma para visualización y análisis de controles ITGC en aplicaciones corporativas.</p>
+                            <div class="project-tags">
+                                <span>MongoDB</span>
+                                <span>C++</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section">
+            <div class="section-content">
+                <h2 class="section-title"><span data-i18n="contact_title_1">Ponte en</span> <span class="highlight" data-i18n="contact_title_2">Contacto</span></h2>
+                <div class="contact-container">
+                    <div class="contact-info">
+                        <h3 data-i18n="contact_info_title">Información de Contacto</h3>
+                        <p data-i18n="contact_info_desc">Actualmente estoy abierto a nuevas oportunidades en el área de sistemas. ¡Hablemos!</p>
+                        <ul class="contact-list">
+                            <li>
+                                <i class="fas fa-phone"></i>
+                                <span>1532103210</span>
+                            </li>
+                            <li>
+                                <i class="fas fa-envelope"></i>
+                                <span>cristian.gr@correo.com</span>
+                            </li>
+                            <li>
+                                <i class="fas fa-map-marker-alt"></i>
+                                <span data-i18n="contact_loc">Martínez, San Isidro. Provincia de Bs As</span>
+                            </li>
+                        </ul>
+                        <div class="social-links">
+                            <a href="https://www.linkedin.com/in/cristian-rodriguez-3a5a68260/" target="_blank" class="social-btn"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#" class="social-btn"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                    <form class="contact-form" id="contact-form">
+                        <div class="form-group">
+                            <input type="text" id="name" placeholder="Tu Nombre" data-i18n-placeholder="contact_ph_name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" placeholder="Tu Correo Electrónico" data-i18n-placeholder="contact_ph_email" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" rows="5" placeholder="Tu Mensaje" data-i18n-placeholder="contact_ph_msg" required></textarea>
+                        </div>
+                        <button type="submit" class="btn primary-btn submit-btn"><span data-i18n="contact_btn_send">Enviar Mensaje</span> <i class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
